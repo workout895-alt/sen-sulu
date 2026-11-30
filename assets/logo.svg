@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Логотип Сен сұлу">
+  <defs>
+    <linearGradient id="logoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdfb"/>
+      <stop offset="1" stop-color="#efe3d6"/>
+    </linearGradient>
+    <linearGradient id="logoLine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b99367"/>
+      <stop offset="1" stop-color="#7f5a3a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="49" fill="url(#logoBg)"/>
+  <circle cx="50" cy="50" r="43" fill="none" stroke="url(#logoLine)" stroke-width="0.9"/>
+  <circle cx="50" cy="50" r="38.5" fill="none" stroke="#dfcdb8" stroke-width="0.6"/>
+  <text x="50" y="66" text-anchor="middle" font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif" font-size="54" font-weight="600" font-style="italic" fill="#33241d">S</text>
+  <path d="M76 22.5l1.8 4.4 4.4 1.8-4.4 1.8-1.8 4.4-1.8-4.4-4.4-1.8 4.4-1.8z" fill="#b99367"/>
+</svg>
